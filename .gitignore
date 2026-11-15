@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Script output (may contain personal/account data)
+outputs/
+*.csv
+*.tsv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
